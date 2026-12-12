@@ -1,9 +1,9 @@
 # Condensated Vault Exporter
 
 > [!CAUTION]
-> **DANGEROUS EXPERIMENTAL CRASH-TEST — USE AT YOUR OWN RISK**
+> **DO NOT USE — ARCHIVED CRASH-TEST (built by multiple AIs on [arena.ai](https://arena.ai))**
 >
-> This repository is an experimental crash-test project, not production-ready software. It has not been independently analyzed, security-audited, or comprehensively tested for safe real-world use. Automated tests exist in the repository, but they are limited and do not establish safety. Defects may corrupt, overwrite, omit, or expose vault data. Use only in a disposable test vault or on a disposable copy, with a separate verified backup; never use it on valuable, sensitive, or production data. By running it, you accept all risks. Read [SAFETY.md](SAFETY.md).
+> **Do not use this project.** This repository is an experimental crash-test built by multiple AI models on [arena.ai](https://arena.ai). It is not production-ready, has not been audited or reliably tested, and may corrupt, overwrite, omit, or expose vault data. This repository is now archived in read-only mode.
 
 **Export whole folders of Obsidian notes into merged files that a language model can actually use** — token-budgeted parts, duplicates collapsed, boilerplate removed, summaries where they help, and provenance for every sentence.
 
